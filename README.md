@@ -2,12 +2,12 @@
 
 Official public releases repository for **DW Ultimate Windows & Aluminium**.
 
-- **Latest Release:** [v154](https://github.com/pareshradadiya9706-commits/dw-app-releases/releases/tag/v154)
-- **Version:** 1.0.154 (Build 154)
-- **Release Date:** 2026-12-06 10:39 UTC
+- **Latest Release:** [v155](https://github.com/pareshradadiya9706-commits/dw-app-releases/releases/tag/v155)
+- **Version:** 1.0.155 (Build 155)
+- **Release Date:** 2026-12-06 11:21 UTC
 
 ### 📥 ડાઉનલોડ લિંક્સ (Direct Download Links):
-- 📱 **મોબાઇલ માટે (Mobile Smartphones - ARM64):** [app-arm64-v8a-release.apk](https://github.com/pareshradadiya9706-commits/dw-app-releases/releases/download/v154/app-arm64-v8a-release.apk)
-- 🌐 **યુનિવર્સલ વર્ઝન (Universal - All Devices):** [app-universal-release.apk](https://github.com/pareshradadiya9706-commits/dw-app-releases/releases/download/v154/app-universal-release.apk)
-- 📱 **જૂના ૩૨-બીટ મોબાઇલ માટે (Older 32-bit Phones - ARMv7):** [app-armeabi-v7a-release.apk](https://github.com/pareshradadiya9706-commits/dw-app-releases/releases/download/v154/app-armeabi-v7a-release.apk)
-- 💻 **કમ્પ્યુટર / લેપટોપ માટે (PC / Laptop / Emulator - x86_64):** [app-x86_64-release.apk](https://github.com/pareshradadiya9706-commits/dw-app-releases/releases/download/v154/app-x86_64-release.apk)
+- 📱 **મોબાઇલ માટે (Mobile Smartphones - ARM64):** [app-arm64-v8a-release.apk](https://github.com/pareshradadiya9706-commits/dw-app-releases/releases/download/v155/app-arm64-v8a-release.apk)
+- 🌐 **યુનિવર્સલ વર્ઝન (Universal - All Devices):** [app-universal-release.apk](https://github.com/pareshradadiya9706-commits/dw-app-releases/releases/download/v155/app-universal-release.apk)
+- 📱 **જૂના ૩૨-બીટ મોબાઇલ માટે (Older 32-bit Phones - ARMv7):** [app-armeabi-v7a-release.apk](https://github.com/pareshradadiya9706-commits/dw-app-releases/releases/download/v155/app-armeabi-v7a-release.apk)
+- 💻 **કમ્પ્યુટર / લેપટોપ માટે (PC / Laptop / Emulator - x86_64):** [app-x86_64-release.apk](https://github.com/pareshradadiya9706-commits/dw-app-releases/releases/download/v155/app-x86_64-release.apk)
